@@ -4,7 +4,7 @@ https://hackingcpp.com/cpp/cheat_sheets.html
 
 ### Rules for Different Ways of Initialisation
 
-| `_______________` | always has<br> defined value | \*narrowing is error | works for `initializer_`<br>`list<>` | `explicit`<br> conversion<br> supported | works for aggregates | works for `auto` | works for members |
+| `_______________` | always has<br> defined value | narrowing\* is error | works for `initializer_`<br>`list<>` | `explicit`<br> conversion<br> supported | works for aggregates | works for `auto` | works for members |
 | -------------: | ------------- | ----- | ----- | ----- | ----- | ----- | ----- |
 | `Type i;`     | **no** | - | **yes** | - | **yes** (no init) | **no** | **yes** |
 | `Type i{};`   | **yes** | - | **yes** | - | **yes** | **no** | **yes** |

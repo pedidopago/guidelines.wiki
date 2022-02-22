@@ -19,7 +19,7 @@ https://hackingcpp.com/cpp/cheat_sheets.html
 
 🧮: function declaration (does not apply)
 ⚡️: direct initialisation
-📇: copy initialisation
+📇: copy initialisation  
 (1): **g++** needs `-pedantic-errors` or `-Werror=narrowing` to detect narrowing errors
 (2): `std::initializer_list<>` before g++ 5, clang 3.8, and Visual Studio 2015
 

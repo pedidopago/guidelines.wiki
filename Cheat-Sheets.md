@@ -17,10 +17,10 @@ https://hackingcpp.com/cpp/cheat_sheets.html
 | `Type i = (x);` 📇 | **yes** (1 arg) | **no** | **no** | **no** | since C++20, not nested | **yes** (1 arg) | **yes** (1 arg) |
 | `Type i = (x,y);` 📇 | **yes** (last arg) | **no** | **no** | **no** | since C++20, not nested | **yes** (last arg) | **yes** (last arg) |
 
-🧮: function declaration (does not apply)
-⚡️: direct initialisation
+🧮: function declaration (does not apply)  
+⚡️: direct initialisation  
 📇: copy initialisation  
-(1): **g++** needs `-pedantic-errors` or `-Werror=narrowing` to detect narrowing errors
+(1): **g++** needs `-pedantic-errors` or `-Werror=narrowing` to detect narrowing errors  
 (2): `std::initializer_list<>` before g++ 5, clang 3.8, and Visual Studio 2015
 
 [source](josuttis.com/cpp/c++initialization.pdf)

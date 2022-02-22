@@ -2,7 +2,7 @@
 
 https://hackingcpp.com/cpp/cheat_sheets.html
 
-### C++: Rules for Different Ways of Initialization
+### Rules for Different Ways of Initialisation
 
 |           | always has<br> defined value | narrowing is error | works for `initializer_`<br>`list<>` | `explicit`<br> conversion<br> supported | works for aggregates | works for `auto` | works for members |
 | ------------- | ------------- | ----- | ----- | ----- | ----- | ----- | ----- |

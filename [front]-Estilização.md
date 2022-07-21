@@ -1,3 +1,5 @@
+Padrões, guias e boas práticas que devem ser seguidos nos arquivos de estilização.
+
 # Organização das propriedades de css
 A estilização de um componente pode demandar uma grande quantidade de propriedades que, se mal organizadas, dificultam a leitura. Um padrão de organização das propriedades facilita encontrar propriedades, corrigir e evitar possíveis problemas.
 

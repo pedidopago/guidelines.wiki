@@ -1,4 +1,6 @@
 # Front-end
+  * Tecnologias
+    * [Next.js](https://github.com/pedidopago/guidelines/wiki/%5Bfront%5D-Next.js)
   * [Código](https://github.com/pedidopago/guidelines/wiki/%5Bfront%5D-C%C3%B3digo)
     * [Return dos components funcionais](https://github.com/pedidopago/guidelines/wiki/%5Bfront%5D-C%C3%B3digo#return-dos-componentes-funcionais)
   * [Estilização](https://github.com/pedidopago/guidelines/wiki/%5Bfront%5D-Estiliza%C3%A7%C3%A3o)
